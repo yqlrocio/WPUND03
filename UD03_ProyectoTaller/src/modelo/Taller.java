@@ -136,8 +136,10 @@ public class Taller {
 
     @Override
     public String toString() {
-        StringBuilder texto = new StringBuilder(nombre);
-        for (Coche coche : coches) {
+      
+    	StringBuilder texto = new StringBuilder(nombre);
+      
+    	for (Coche coche : coches) {
             texto.append("\n").append(coche);
         }
         return texto.toString();
@@ -146,44 +148,99 @@ public class Taller {
     // TODO 1: clasificar el estado de mantenimiento.
     public String clasificarMantenimiento(String matricula) {
         
-    	String res; 
-    	
-    	throw new UnsupportedOperationException("Pendiente");
-       
-//        if (matricula.equals(matricula)) {
-//        	if() {
-//        	res = "URGENTE";	
-//        	} else if () {
-//        		res = "REVISIÓN";
-//        	} else if () {
-//        		
-//        	}
-//        	
-//    }
+    	String res = "NO_ENCONTRADO"; 
+    	Coche coche = buscarCoche(matricula);
+    	       
+        if (coche != null) {
+        	if(coche.getCosteReparacion() >= 500 || coche.getKilometros() >= 200000) {
+        	res = "URGENTE";	
+        	} else if (coche.getKilometros() >= 100000 || coche.getCosteReparacion() >= 200) {
+        		res = "REVISIÓN";
+        	} else {
+        		res = "NORMAL";
+        	}	
+        }
+        return res; 
     }
 
     // TODO 2: imprimir el informe gráfico de reparaciones.
     public void imprimirGraficoCostes(int eurosPorAsterisco) {
-        throw new UnsupportedOperationException("Pendiente");
+    	
+    	for (int i = 0; i < coches.size(); i++) {
+            Coche coche = coches.get(i);
+            int numAsteriscos = (int) (coche.getCosteReparacion() / eurosPorAsterisco);
+            
+            System.out.print(coche.getMatricula() + ": ");
+            for (int j = 0; j < numAsteriscos; j++) {
+                System.out.print("*");
+            }
+            System.out.println();
+        }
     }
 
     // TODO 3: localizar el primer coche con revisión pendiente.
     public Coche primeroPendienteRevision(int intervalo, int margen) {
-        throw new UnsupportedOperationException("Pendiente");
-    }
+    	
+    	Coche res = null;
+
+        for (int i = 0; i < coches.size(); i++) {
+            Coche coche = coches.get(i);
+            int resto = coche.getKilometros() % intervalo;
+            int distancia = (resto == 0) ? 0 : intervalo - resto;
+
+            if (distancia <= margen) {
+                res = coche;
+                break;
+            }
+        }
+        return res;    
+     }
 
     // TODO 4: calcular el presupuesto de forma recursiva.
     public double getCosteTotalRecursivo() {
-        throw new UnsupportedOperationException("Pendiente");
+    	return getCosteTotalRecursivo(0);
+    }
+
+    private double getCosteTotalRecursivo(int indice) {
+        
+    	double suma = 0;
+        
+        if (indice < coches.size()) {
+            suma = coches.get(indice).getCosteReparacion() + getCosteTotalRecursivo(indice + 1);
+        }
+        return suma;
     }
 
     // TODO 5: buscar un grupo consecutivo de reparaciones.
     public int primeraVentanaObjetivo(int longitud, double objetivo) {
-        throw new UnsupportedOperationException("Pendiente");
-    }
+    	int res = -1;
+
+        for (int i = 0; i <= coches.size() - longitud; i++) {
+            double sumaVentana = 0;
+            for (int j = 0; j < longitud; j++) {
+                sumaVentana += coches.get(i + j).getCosteReparacion();
+            }
+            if (sumaVentana >= objetivo) {
+                res = i;
+                break;
+            }
+        }
+        return res;    
+     }
 
     // TODO 6: comprobar la alternancia de cargas de trabajo.
     public boolean alternatesRepairCost(double threshold) {
-        throw new UnsupportedOperationException("Pendiente");
+    	boolean alternates = true;
+
+        for (int i = 1; i < coches.size(); i++) {
+            boolean previousIsHigh = coches.get(i - 1).getCosteReparacion() >= threshold;
+            boolean currentIsHigh = coches.get(i).getCosteReparacion() >= threshold;
+
+            if (previousIsHigh == currentIsHigh) {
+                alternates = false;
+                break;
+            }
+        }
+        return alternates;
     }
 }

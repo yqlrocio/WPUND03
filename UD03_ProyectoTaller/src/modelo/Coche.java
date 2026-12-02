@@ -9,12 +9,11 @@ public class Coche {
     private int kilometros;
     private double costeReparacion;
 
-    public Coche(String matricula, String modelo,
-                 int kilometros, double costeReparacion) {
-        if (matricula == null || matricula.isBlank()
-                || modelo == null || modelo.isBlank()) {
+    public Coche(String matricula, String modelo, int kilometros, double costeReparacion) {
+        if (matricula == null || matricula.isBlank() || modelo == null || modelo.isBlank()) {
             throw new IllegalArgumentException("Datos obligatorios");
         }
+        
         this.matricula = matricula.trim().toUpperCase();
         this.modelo = modelo;
         setKilometros(kilometros);

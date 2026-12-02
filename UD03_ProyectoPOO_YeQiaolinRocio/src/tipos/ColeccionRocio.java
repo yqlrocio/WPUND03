@@ -50,19 +50,19 @@ public class ColeccionRocio {
 		
 	// C4: ELIMINAR VIDEOJUEGO
 	public boolean eliminarPorId(Integer id) {
-		    if (id == null) {
-		        return false;
-		    }
+	    if (id == null) {
+	        return false;
+	    }
 
-		    for (VideoJuegoRocio juego : this.juegos) {
-		        if (juego.getID().equals(id)) {
-		            this.juegos.remove(juego);
-		            return true;
-		        }
-		    }
-		    
-		    return false;
-		}
+	    for (VideoJuegoRocio juego : this.juegos) {
+	        if (juego.getID().equals(id)) {
+	            this.juegos.remove(juego);
+	            return true;
+	        }
+	    }
+	    
+	    return false;
+	}
 	
 	// C5: Contar elementos
     public int contarElementos() {
