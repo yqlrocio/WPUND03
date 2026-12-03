@@ -26,9 +26,6 @@ public class TestProyecto {
 		// P4: ELIMINA UN IDENTIFICADOR (ID) YA EXISTENTE
 		miColeccion.eliminarPorId(2);
 		
-		// P5: 
-		
-		
 		// P6: CALCULAR LA MEDIA DE HORAS JUGADAS DE UN JUGADOR
 		System.out.println("La media de hora de juegos de Rocio es de: " + miColeccion.calcularMediaHoras());
 		

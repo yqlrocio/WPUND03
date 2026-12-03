@@ -200,19 +200,18 @@ public class Taller {
     public double getCosteTotalRecursivo() {
     	return getCosteTotalRecursivo(0);
     }
-
-    private double getCosteTotalRecursivo(int indice) {
-        
-    	double suma = 0;
-        
-        if (indice < coches.size()) {
-            suma = coches.get(indice).getCosteReparacion() + getCosteTotalRecursivo(indice + 1);
+    
+    	private double getCosteTotalRecursivo (int indice) {
+    		int res = 0;
+    		if (indice >= coches.size()) {
+            return 0;
         }
-        return suma;
+    		return res;
     }
-
+  
     // TODO 5: buscar un grupo consecutivo de reparaciones.
     public int primeraVentanaObjetivo(int longitud, double objetivo) {
+    	
     	int res = -1;
 
         for (int i = 0; i <= coches.size() - longitud; i++) {
@@ -230,6 +229,7 @@ public class Taller {
 
     // TODO 6: comprobar la alternancia de cargas de trabajo.
     public boolean alternatesRepairCost(double threshold) {
+    
     	boolean alternates = true;
 
         for (int i = 1; i < coches.size(); i++) {

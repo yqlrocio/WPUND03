@@ -15,11 +15,7 @@ public class ColeccionRocio {
 	    }
 	    this.jugador = jugador;
 	    this.juegos = new ArrayList<>();
-	}
-	
-//	public List <VideoJuegoRocio> getVideoJuegoRocio() {
-//		return new ArrayList<>(juegos);
-//	}
+	}	
 	
 	// C2: AGREGAR VIDEOJUEGO
 	public boolean agregar(VideoJuegoRocio juego) {
@@ -34,19 +30,31 @@ public class ColeccionRocio {
 	    return this.juegos.add(juego);
 	}
 	
-	// C3: BUSCAR VIDEOJUEGO POR ID
-		public VideoJuegoRocio buscarPorId(Integer id) {
-		    if (id == null) {
-		        return null;
-		    }
-		    for (VideoJuegoRocio juego : this.juegos) {
-		        if (juego.getID().equals(id)) {
-		            return juego;
-		        }
-		    }
+	public String getJugador() {
+		return jugador;
+	}
 
-		    return null;
-		}
+	public void setJugador(String jugador) {
+		this.jugador = jugador;
+	}
+
+	public List<VideoJuegoRocio> getJuegos() {
+		return new ArrayList<>(juegos);
+	}
+
+	// C3: BUSCAR VIDEOJUEGO POR ID
+	public VideoJuegoRocio buscarPorId(Integer id) {
+	    if (id == null) {
+	        return null;
+	    }
+	    for (VideoJuegoRocio juego : this.juegos) {
+	        if (juego.getID().equals(id)) {
+	            return juego;
+	        }
+	    }
+
+	    return null;
+	}
 		
 	// C4: ELIMINAR VIDEOJUEGO
 	public boolean eliminarPorId(Integer id) {
@@ -68,12 +76,6 @@ public class ColeccionRocio {
     public int contarElementos() {
         return juegos.size();
     }
-    
-    // C6: 
-    
-    
-    // C7: 
-    
     
 	// C8: CALCULAR LA MEDIA DE HORAS JUGADAS POR LOS JUGADORES
 	public Integer calcularMediaHoras() {
