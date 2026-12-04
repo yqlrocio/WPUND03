@@ -5,7 +5,10 @@ import java.util.List;
 
 public class ColeccionRocio {
 	
-	// C1: IDENTIFICAR COLECCIÓN Y LISTA PRIVADA
+	// C1:  La clase contenedora tiene al menos dos atributos: un dato que la 
+	// identifique (por ejemplo, nombre del taller) y una lista privada 
+	// List<Entidad> de la clase anterior. Inicializa la lista correctamente.
+
 	public String jugador;
 	private List <VideoJuegoRocio> juegos;
 	
@@ -17,7 +20,10 @@ public class ColeccionRocio {
 	    this.juegos = new ArrayList<>();
 	}	
 	
-	// C2: AGREGAR VIDEOJUEGO
+	// C2: Implementa agregar(Entidad elemento). No debe admitirse null ni 
+	// otro elemento con el mismo identificador. Indica el éxito de la 
+	// operación mediante boolean o documenta claramente el uso de excepciones.
+
 	public boolean agregar(VideoJuegoRocio juego) {
 	    if (juego == null) {
 	        return false;
@@ -42,7 +48,10 @@ public class ColeccionRocio {
 		return new ArrayList<>(juegos);
 	}
 
-	// C3: BUSCAR VIDEOJUEGO POR ID
+	// C3: Implementa buscarPorId(String id), que devuelva la entidad 
+	// localizada o null si no aparece. Para códigos String utiliza equals(), 
+	// nunca ==.
+	
 	public VideoJuegoRocio buscarPorId(Integer id) {
 	    if (id == null) {
 	        return null;
@@ -56,7 +65,9 @@ public class ColeccionRocio {
 	    return null;
 	}
 		
-	// C4: ELIMINAR VIDEOJUEGO
+	// C4: Implementa eliminarPorId(String id), que retire el objeto si 
+	// existe y permita comprobar si se ha eliminado.
+	
 	public boolean eliminarPorId(Integer id) {
 	    if (id == null) {
 	        return false;
@@ -72,12 +83,17 @@ public class ColeccionRocio {
 	    return false;
 	}
 	
-	// C5: Contar elementos
+	// C5: Implementa contarElementos() y un mecanismo legible para mostrar 
+	// el contenido completo (por ejemplo, toString() con un recorrido de la 
+	// lista).
     public int contarElementos() {
         return juegos.size();
     }
     
-	// C8: CALCULAR LA MEDIA DE HORAS JUGADAS POR LOS JUGADORES
+	// C8: Implementa calcularMedia...(): calcula la media del mismo atributo 
+    // numérico y devuelve 0.0 cuando no haya elementos. Recorre la lista 
+    // con for o for-each.
+
 	public Integer calcularMediaHoras() {
 		Integer suma = 0;
 		Integer contador = 0;

@@ -4,7 +4,12 @@ import java.util.Objects;
 
 public class VideoJuegoRocio {
 	
-	// E1 ATRIBUTOS PRIVADOS
+	// E1 Define, como mínimo, cuatro atributos privados con significado real 
+	// en tu temática. Debe existir: un identificador único (por ejemplo, 
+	// código o matrícula), un nombre o descripción, un dato numérico útil 
+	// para realizar cálculos, y un cuarto dato de tu elección (por ejemplo, 
+	// categoría, estado, fecha o atributo booleano).
+	
 	private final Integer ID;
 	private String nombre; 
 	private Double precio;
@@ -13,7 +18,16 @@ public class VideoJuegoRocio {
 	private Boolean completado;
 	private Genero genero;
 	
-	// E2 Y E3: CONSTRUCTOR, GETTERS Y SETTERS
+	// E2:  El identificador se establece en el constructor y no puede 
+	// cambiarse después: emplea private final y un getter, sin setter. 
+	// Diseña un constructor por parámetros que inicialice correctamente 
+	// todos los datos necesarios.
+	
+	// E3:  Incluye getters y solo los setters razonables. Valida tanto al 
+	// construir como al modificar (por ejemplo, texto no vacío, cantidades 
+	// no negativas o fechas coherentes). Usa IllegalArgumentException cuando 
+	// corresponda.
+
 	public VideoJuegoRocio(Integer id, String nombre, Double precio, String fechaDeSalida, Integer horasJugadas,
 			Boolean completado, Genero genero) {
 		this.ID = id;
@@ -68,11 +82,11 @@ public class VideoJuegoRocio {
 	public Genero getGenero() {
 		return genero;
 	}
-
-	// E4:
 	
+	// E5: Añade al menos un método de consulta o propiedad calculada que NO
+	// se guarde como atributo (por ejemplo, antigüedad, precio con IVA, 
+	// puntuación media o valor calculado).
 	
-	// E5: CALCULAR LA CATEGORIA SEGÚN LAS HORAS JUGADAS
     public String calcularCategoriaDedicacion() {
         if (horasJugadas == 0) {
             return "Sin empezar";
@@ -85,7 +99,8 @@ public class VideoJuegoRocio {
         }
     }
     
-	// E6: TOSTRING()
+	// E6: Sobrescribe toString() con una representación breve y útil de la 
+    // entidad.
 	@Override
 	public String toString() {
 		return "ID=" + ID + ", Nombre = " + nombre + ", Precio = " + precio + ", Fecha de Salida = "
