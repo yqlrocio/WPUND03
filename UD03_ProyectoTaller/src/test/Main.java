@@ -26,6 +26,11 @@ public class Main {
         System.out.println(taller.buscarCoche("2345bcd"));
         System.out.println(taller.esCosteCasiCreciente()); // true
         System.out.println(taller);
+        
+        // MÉTODOS RELACIONADOS CON LOS EJERCICIOS DE LA UND02
+        System.out.println();
+        System.out.println("----- MÉTODOS RELACIONADO CON LA UND02 -----");
+        System.out.println(taller.clasificarMantenimiento ("KLM12354"));
     }
 }
 
