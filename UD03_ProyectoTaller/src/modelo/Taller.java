@@ -179,23 +179,36 @@ public class Taller {
     }
 
     // TODO 3: localizar el primer coche con revisión pendiente.
+//    public Coche primeroPendienteRevision(int intervalo, int margen) {
+//    	
+//    	Coche res = null;
+//
+//        for (int i = 0; i < coches.size(); i++) {
+//            Coche coche = coches.get(i);
+//            int resto = coche.getKilometros() % intervalo;
+//            int distancia = (resto == 0) ? 0 : intervalo - resto;
+//
+//            if (distancia <= margen) {
+//                res = coche;
+//                break;
+//            }
+//        }
+//        return res;    
+//     }
+    
+    // ESTRUCTURA PARA EL EXAMEN
     public Coche primeroPendienteRevision(int intervalo, int margen) {
-    	
-    	Coche res = null;
-
-        for (int i = 0; i < coches.size(); i++) {
-            Coche coche = coches.get(i);
-            int resto = coche.getKilometros() % intervalo;
-            int distancia = (resto == 0) ? 0 : intervalo - resto;
-
-            if (distancia <= margen) {
-                res = coche;
-                break;
-            }
-        }
-        return res;    
-     }
-
+    	Coche res = null; 
+    	for (Coche coche : coches ) {
+    		int faltaParaRevision = intervalo - coche.getKilometros() % intervalo;
+    		if (faltaParaRevision <= margen) {
+    			res = coche;
+    			break; 
+    		}
+    	}
+    	return res;
+    }
+    
     // TODO 4: calcular el presupuesto de forma recursiva.
     public double getCosteTotalRecursivo() {
     	return getCosteTotalRecursivo(0);
