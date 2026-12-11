@@ -107,4 +107,17 @@ public class ColeccionRocio {
 		return suma/contador;
 	}
 
+	// MÉTODOS EQUIVALENTES A LOS MÉTODOS DEL EXAMEN TEMA 2
+	
+	// Sirve para buscar el primer juego que encaje con un género y un presupuesto máximo:
+	public VideoJuegoRocio primeroBaratoPorGenero(Genero genero, double precioMaximo) {
+		VideoJuegoRocio res = null;
+		for (VideoJuegoRocio juego : juegos) {
+			if (juego.getGenero() == genero && juego.getPrecio() <= precioMaximo) {
+				res = juego;
+				break;
+			}
+		}
+		return res;
+	}
 }
