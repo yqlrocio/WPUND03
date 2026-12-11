@@ -84,4 +84,3 @@ public class Main {
      System.out.println("Alterna con umbral 500 (Esperado: false): " + taller.alternatesRepairCost(500.0));
     }
 }
-
