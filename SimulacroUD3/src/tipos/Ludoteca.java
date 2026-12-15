@@ -5,6 +5,14 @@ import java.util.List;
 
 public class Ludoteca {
 
+	// EJERCICIO 2
+	
+	// a) Implementa los atributos, el constructor y los getters 
+	// del nombre y de videojuegos. El método getVideojuegos() 
+	// debe devolver una copia de la lista, de manera que añadir o 
+	// eliminar elementos en la lista devuelta no modifique la 
+	// lista interna de Ludoteca. No implementes setters. 
+	
 	private String nombre; 
 	private List<Videojuego> videojuegos;
 	
@@ -20,7 +28,6 @@ public class Ludoteca {
 	public List<Videojuego> getVideojuegos() {
 		return new ArrayList<>(videojuegos);
 	}
-	
 
 	// b) Implementa buscarVideojuego: devuelve el videojuego cuyo 
 	// código coincida con el recibido o null si no existe o si 
@@ -52,8 +59,47 @@ public class Ludoteca {
 		
 		if (videojuego != null && buscarVideojuego(videojuego.getCodigo()) == null) {
 			videojuegos.add(videojuego);
+			res = true; 
 		}
 		return res; 
 	}
 
+	// d) Implementa contarVideojuegos, que devuelve el número de 
+	// elementos registrados. 
+	
+	public Integer contarVideojuegos() {
+		return videojuegos.size();
+	}
+
+	// EJERCICIO 3
+
+	// a) Añade a Ludoteca un método que devuelva una nueva lista 
+	// con los videojuegos no completados, en el mismo orden en el 
+	// que se registraron. Si no hay ninguno, devuelve una lista 
+	// vacía. No modifiques la lista original.
+	
+	public List<Videojuego> obtenerPendientes() {
+		List<Videojuego> res = new ArrayList<Videojuego>();
+		for (Videojuego v : videojuegos) {
+			if (!v.getCompletado()) {
+				res.add(v);
+			}
+		}
+		return res; 
+	}
+	
+	// b) Añade un método que devuelva el videojuego con más 
+	// minutos jugados. Si hay empate, devuelve el primero 
+	// registrado. Si la ludoteca está vacía, devuelve null.
+	
+	public Videojuego masJugado() {
+		Videojuego res = null; 
+		for (Videojuego v : videojuegos) {
+			if (res == null || v.getMinutosJugados()>res.getMinutosJugados()) {
+				res = v; 
+			}
+		}
+		return res; 
+	}
+	
 }
