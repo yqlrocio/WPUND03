@@ -78,6 +78,4 @@ public class Videojuego {
 		return Objects.equals(codigo, other.codigo);
 	}
 	
-	
-	
 }
