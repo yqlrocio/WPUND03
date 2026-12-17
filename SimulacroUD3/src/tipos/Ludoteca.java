@@ -1,4 +1,4 @@
-package tipos;
+ package tipos;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -217,4 +217,3 @@ public class Ludoteca {
 	}
 	
 }
-
