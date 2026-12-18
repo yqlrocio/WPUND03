@@ -275,7 +275,7 @@ public class Ejercicios3 {
 		return lis;
 	}
 	
-	// mínimo
+	// MÍNIMO
 	public static Integer minimo(List<Integer> lis) {
 	    Integer res = lis.get(0); 
 	    for (int i = 1; i < lis.size(); i++) {
@@ -286,4 +286,17 @@ public class Ejercicios3 {
 	    }
 	    return res; 
 	}
+	
+	// RECURSIVIDAD SUMA
+	public static int sumar(int n) {
+	    if (n == 0) {                 // caso base
+	        return 0;
+	    }
+	    return n + sumar(n - 1);      // caso recursivo
+	}
+
+	public static void main(String[] args) {
+	    System.out.println(sumar(5)); // 15
+	}
+	
 }
