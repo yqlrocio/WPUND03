@@ -3,6 +3,7 @@ package ejercicios;
 import java.util.List;
 
 import utiles.Utiles1;
+import utiles.Utiles2;
 
 public class Ejercicios2 {
 
@@ -118,7 +119,7 @@ public class Ejercicios2 {
 			int i = 0; 
 			
 			while (i < numeros.size()) {
-				if (Utiles1.sumaCifras(numeros.get(i))==sumaObjetivo) {
+				if (Utiles2.sumaCifras(numeros.get(i))==sumaObjetivo) {
 					pos = i; 
 					break;
 				}
