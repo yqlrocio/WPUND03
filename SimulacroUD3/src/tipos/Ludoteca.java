@@ -5,7 +5,12 @@ import java.util.List;
 
 public class Ludoteca {
 
-
+	// EJERCICIO 2
+	
+	// Crea la clase Ludoteca en el paquete tipos. Tendrá un atributo privado 
+	// String nombre y un atributo privado List<Videojuego> videojuegos. 
+	// Su constructor recibirá el nombre e inicializará la lista vacía. 
+	
 	private String nombre; 
 	private List<Videojuego> videojuegos;
 	
@@ -17,8 +22,6 @@ public class Ludoteca {
 	public String getNombre() {
 		return nombre;
 	}
-	
-	// EJERCICIO 2
 
 	// a) Implementa los atributos, el constructor y los getters 
 	// del nombre y de videojuegos. El método getVideojuegos() 
