@@ -2,7 +2,7 @@ package ejercicios;
 
 import java.util.List;
 
-import utiles.Utiles;
+import utiles.Utiles1;
 
 public class Ejercicios2 {
 
@@ -62,7 +62,7 @@ public class Ejercicios2 {
 			}
 			
 			for (int i = inicio; i < fin; i++) {
-				if (i!=1 && Utiles.esPrimo(i)|| Utiles.esPerfecto(i)) {
+				if (i!=1 && Utiles1.esPrimo(i)|| Utiles1.esPerfecto(i)) {
 					if (numerosEspeciales >= cantidad) {
 						break;
 					}
@@ -118,7 +118,7 @@ public class Ejercicios2 {
 			int i = 0; 
 			
 			while (i < numeros.size()) {
-				if (Utiles.sumaCifras(numeros.get(i))==sumaObjetivo) {
+				if (Utiles1.sumaCifras(numeros.get(i))==sumaObjetivo) {
 					pos = i; 
 					break;
 				}

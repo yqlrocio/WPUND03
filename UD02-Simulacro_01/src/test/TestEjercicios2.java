@@ -3,7 +3,7 @@ package test;
 import java.util.List;
 import ejercicios.Ejercicios2;
 
-public class TestEjercicios {
+public class TestEjercicios2 {
 
     public static void main(String[] args) {
     	        

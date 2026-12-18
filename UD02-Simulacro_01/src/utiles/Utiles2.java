@@ -1,6 +1,6 @@
 package utiles;
 
-public class Utiles {
+public class Utiles2 {
 
     // Un número primo es mayor que 1 y solo es divisible entre 1 y él mismo.
     public static boolean esPrimo(Integer numero) {

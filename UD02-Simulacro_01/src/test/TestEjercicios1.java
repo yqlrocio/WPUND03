@@ -3,9 +3,9 @@ package test;
 import java.util.ArrayList;
 import java.util.List;
 import ejercicios.Ejercicios1;
-import utiles.Utiles;
+import utiles.Utiles1;
 
-public class TestEjercicios {
+public class TestEjercicios1 {
 
     public static void main(String[] args) {
         //List<Integer> numeros = List.of(2, 4, 3, 6, 5, 28);
@@ -38,16 +38,16 @@ public class TestEjercicios {
         System.out.println("Media 3 (while):    " + Ejercicios1.media3(numeros));
 
         System.out.println("\n--- PRUEBAS DE UTILES ---");
-        System.out.println("¿7 es primo?       " + Utiles.esPrimo(7));
-        System.out.println("¿9 es primo?       " + Utiles.esPrimo(9));
-        System.out.println("¿6 es perfecto?    " + Utiles.esPerfecto(6));
-        System.out.println("¿28 es perfecto?   " + Utiles.esPerfecto(28));
-        System.out.println("¿12 es perfecto?   " + Utiles.esPerfecto(12));
+        System.out.println("¿7 es primo?       " + Utiles1.esPrimo(7));
+        System.out.println("¿9 es primo?       " + Utiles1.esPrimo(9));
+        System.out.println("¿6 es perfecto?    " + Utiles1.esPerfecto(6));
+        System.out.println("¿28 es perfecto?   " + Utiles1.esPerfecto(28));
+        System.out.println("¿12 es perfecto?   " + Utiles1.esPerfecto(12));
         
         //TODO Seguir haciendo las pruebas de los ejercicios
         System.out.println("\n--- FACTORIAL DE UN NÚMERO ---");
-        System.out.println("El factorial de 5 es -->       " + Utiles.esPrimo(5));
-        System.out.println("El factorial de 7 es -->       " + Utiles.esPrimo(7));
+        System.out.println("El factorial de 5 es -->       " + Utiles1.esPrimo(5));
+        System.out.println("El factorial de 7 es -->       " + Utiles1.esPrimo(7));
         
         
         //----------EJERCICIOS DE LA PRUEBA----------

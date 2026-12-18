@@ -1,7 +1,7 @@
 package ejercicios;
 
 import java.util.List;
-import utiles.Utiles;
+import utiles.Utiles1;
 
 public class Ejercicios1 {
 
@@ -58,7 +58,7 @@ public class Ejercicios1 {
         Integer contador = 0;
 
         for (Integer numero : numeros) {
-            if (Utiles.esPrimo(numero)) {
+            if (Utiles1.esPrimo(numero)) {
                 contador++;
             }
         }
@@ -71,7 +71,7 @@ public class Ejercicios1 {
         Integer contador = 0;
 
         for (Integer numero : numeros) {
-            if (Utiles.esPerfecto(numero)) {
+            if (Utiles1.esPerfecto(numero)) {
                 contador++;
             }
         }
