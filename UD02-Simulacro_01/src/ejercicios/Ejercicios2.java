@@ -88,7 +88,7 @@ public class Ejercicios2 {
 			return res; 
 		}
 		
-	    // 5. EJERCICIO 5; CUENTA LOS VALORES CENTRALES QUE SUPERAN A SUS DOS VECINOS POR POR LA DIFERENCIA MÍNIMA INDICADA O MÁS 
+	    // 5. EJERCICIO 5; CUENTA LOS VALORES CENTRALES QUE SUPERAN A SUS DOS VECINOS POR LA DIFERENCIA MÍNIMA INDICADA O MÁS 
 		public static Integer contarPicos(List<Integer> alturas, Integer diferenciaMinima) {
 	        // Si la lista tiene menos de tres elementos, no puede tener picos intermedios
 	        if (alturas == null || alturas.size() < 3) {
