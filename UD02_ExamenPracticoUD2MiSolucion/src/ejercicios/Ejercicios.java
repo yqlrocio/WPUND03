@@ -148,18 +148,3 @@ public class Ejercicios {
 		return solution;
 	}
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

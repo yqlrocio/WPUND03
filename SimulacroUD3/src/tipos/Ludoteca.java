@@ -5,14 +5,7 @@ import java.util.List;
 
 public class Ludoteca {
 
-	// EJERCICIO 2
-	
-	// a) Implementa los atributos, el constructor y los getters 
-	// del nombre y de videojuegos. El método getVideojuegos() 
-	// debe devolver una copia de la lista, de manera que añadir o 
-	// eliminar elementos en la lista devuelta no modifique la 
-	// lista interna de Ludoteca. No implementes setters. 
-	
+
 	private String nombre; 
 	private List<Videojuego> videojuegos;
 	
@@ -24,7 +17,15 @@ public class Ludoteca {
 	public String getNombre() {
 		return nombre;
 	}
+	
+	// EJERCICIO 2
 
+	// a) Implementa los atributos, el constructor y los getters 
+	// del nombre y de videojuegos. El método getVideojuegos() 
+	// debe devolver una copia de la lista, de manera que añadir o 
+	// eliminar elementos en la lista devuelta no modifique la 
+	// lista interna de Ludoteca. No implementes setters. 
+	
 	public List<Videojuego> getVideojuegos() {
 		return new ArrayList<>(videojuegos);
 	}
